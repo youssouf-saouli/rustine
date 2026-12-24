@@ -1,0 +1,12 @@
+torch
+numpy
+opencv-python-headless
+onnx
+onnxruntime
+pycocotools
+Pillow
+requests
+loguru
+tabulate
+psutil
+thop

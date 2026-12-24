@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+.pytest_cache/
+.venv/
+YOLOX/
+runs/
+datasets/
+
+# private notes
+LEARNING.md
+/APP-CONTEXT.md

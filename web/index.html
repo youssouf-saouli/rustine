@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rustine: litter, road damage and traffic</title>
+<meta name="description" content="Marks litter and road damage on a photo, and counts vehicles on a short video. Everything runs in your browser: your pictures never leave your device.">
+<meta name="author" content="Youssouf SAOULI">
+<meta name="theme-color" content="#24272B">
+<link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="canonical" href="https://youssouf-saouli.github.io/rustine/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rustine">
+<meta property="og:url" content="https://youssouf-saouli.github.io/rustine/">
+<meta property="og:title" content="Rustine: litter, road damage and traffic">
+<meta property="og:description" content="Marks litter and road damage on a photo, and counts vehicles on a short video. Your pictures never leave your device.">
+<meta property="og:image" content="https://youssouf-saouli.github.io/rustine/brand/og-en.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Rustine","url":"https://youssouf-saouli.github.io/rustine/","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":["en","fr"],"isAccessibleForFree":true,"description":"Marks litter and road damage on a photo, and counts vehicles on a short video. Your pictures never leave your device.","author":{"@type":"Person","name":"Youssouf SAOULI","url":"https://github.com/youssouf-saouli"}}</script>
+<link rel="preload" href="fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="road">
+  <div class="top">
+    <a class="brand" href="./"><img src="brand/mark.svg" alt="" width="40" height="40"><span data-i18n="brand">Rustine</span></a>
+    <nav aria-label="Navigation">
+      <a href="./" aria-current="page" data-i18n="nav.scan">Check</a>
+      <a href="method.html" data-i18n="nav.method">Method</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Language / Langue">
+      <button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false" aria-label="Français">FR</button>
+    </div>
+  </div>
+  <h1 data-i18n="home.title">What should we look for in this street?</h1>
+  <div class="lanes" role="tablist" data-i18n-attr="aria-label:lanes.label">
+    <button role="tab" id="tab-litter" data-mode="litter" aria-controls="main"><span class="paint" data-i18n="lane.litter">Litter</span><span class="sub" data-i18n="lane.litter.sub"></span></button>
+    <button role="tab" id="tab-road" data-mode="road" aria-controls="main"><span class="paint" data-i18n="lane.road">Road</span><span class="sub" data-i18n="lane.road.sub"></span></button>
+    <button role="tab" id="tab-traffic" data-mode="traffic" aria-controls="main"><span class="paint" data-i18n="lane.traffic">Traffic</span><span class="sub" data-i18n="lane.traffic.sub"></span></button>
+  </div>
+</header>
+
+<main id="main" role="tabpanel" aria-labelledby="tab-litter" tabindex="-1">
+  <section class="work" data-i18n-attr="aria-label:stage.label">
+    <div class="stage" id="stage">
+      <canvas id="view" role="img"></canvas>
+      <div class="veil" id="veil" hidden>
+        <p id="veil-text"></p>
+        <progress id="bar" max="1" value="0" hidden data-i18n-attr="aria-label:load.label"></progress>
+        <p id="veil-small" class="small"></p>
+      </div>
+    </div>
+    <p id="credit" class="credit"></p>
+    <div class="actions">
+      <button type="button" id="run" class="main"></button>
+      <label class="upload" for="file"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v4h16v-4"/></svg><span id="upload-text"></span></label>
+      <input id="file" class="sr" type="file">
+    </div>
+    <p class="private"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6zM8.5 11V7.5a3.5 3.5 0 0 1 7 0V11"/></svg><span data-i18n="private"></span></p>
+    <div class="examples" id="examples" role="group" data-i18n-attr="aria-label:examples.label"></div>
+  </section>
+
+  <aside class="panel" data-i18n-attr="aria-label:results.label">
+    <div id="summary" aria-live="polite"><p class="big" id="big"></p><p id="lead"></p></div>
+    <p class="note" id="note" data-i18n="note.road" hidden></p>
+    <div class="field">
+      <label for="threshold"><span data-i18n="threshold.label"></span> <output id="threshold-value" for="threshold"></output></label>
+      <input id="threshold" type="range" min="10" max="90" step="1">
+      <p class="hint" id="threshold-hint"></p>
+    </div>
+    <fieldset class="field" id="line" hidden>
+      <legend data-i18n="line.label"></legend>
+      <div class="seg">
+        <label><input type="radio" name="axis" value="x" checked><span data-i18n="line.x"></span></label>
+        <label><input type="radio" name="axis" value="y"><span data-i18n="line.y"></span></label>
+      </div>
+      <label for="line-at" data-i18n="line.at"></label>
+      <input id="line-at" type="range" min="10" max="90" step="1" value="50">
+      <p class="hint" data-i18n="line.hint"></p>
+    </fieldset>
+    <div class="table" id="table-box" tabindex="0" role="region" data-i18n-attr="aria-label:table.label" hidden><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+    <div id="advice-box" hidden>
+      <h2 data-i18n="advice.title"></h2>
+      <ul id="advice"></ul>
+    </div>
+    <div class="field export" id="export-box" hidden>
+      <label for="place" data-i18n="place.label"></label>
+      <input id="place" type="text" maxlength="160" autocomplete="off" data-i18n-attr="placeholder:place.placeholder">
+      <p class="hint" data-i18n="place.hint"></p>
+      <button type="button" id="csv" data-i18n="csv"></button>
+    </div>
+  </aside>
+</main>
+<footer><p data-i18n="foot.limit"></p><p><span data-i18n="foot.by"></span> <a href="https://github.com/youssouf-saouli">Youssouf SAOULI</a></p></footer>
+<noscript><p>This page needs JavaScript. / Cette page a besoin de JavaScript.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

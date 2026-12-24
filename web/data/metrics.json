@@ -1,0 +1,973 @@
+{
+ "litter": {
+  "model": {
+   "taco": {
+    "images": 327,
+    "ap50": 0.438,
+    "ap50_95": 0.284,
+    "per_class": {
+     "litter": 0.438
+    },
+    "threshold": 0.52,
+    "overall": {
+     "precision": 0.774,
+     "recall": 0.322,
+     "f1": 0.455,
+     "found": 508,
+     "correct": 393,
+     "truth": 1221
+    },
+    "by_threshold": {
+     "0.1": {
+      "precision": 0.366,
+      "recall": 0.518,
+      "f1": 0.429,
+      "found": 1729,
+      "correct": 633,
+      "truth": 1221
+     },
+     "0.2": {
+      "precision": 0.518,
+      "recall": 0.455,
+      "f1": 0.485,
+      "found": 1074,
+      "correct": 556,
+      "truth": 1221
+     },
+     "0.3": {
+      "precision": 0.618,
+      "recall": 0.4,
+      "f1": 0.485,
+      "found": 790,
+      "correct": 488,
+      "truth": 1221
+     },
+     "0.4": {
+      "precision": 0.698,
+      "recall": 0.365,
+      "f1": 0.48,
+      "found": 639,
+      "correct": 446,
+      "truth": 1221
+     },
+     "0.5": {
+      "precision": 0.761,
+      "recall": 0.332,
+      "f1": 0.462,
+      "found": 532,
+      "correct": 405,
+      "truth": 1221
+     },
+     "0.6": {
+      "precision": 0.82,
+      "recall": 0.291,
+      "f1": 0.429,
+      "found": 433,
+      "correct": 355,
+      "truth": 1221
+     },
+     "0.7": {
+      "precision": 0.884,
+      "recall": 0.232,
+      "f1": 0.367,
+      "found": 320,
+      "correct": 283,
+      "truth": 1221
+     },
+     "0.8": {
+      "precision": 0.928,
+      "recall": 0.147,
+      "f1": 0.254,
+      "found": 194,
+      "correct": 180,
+      "truth": 1221
+     },
+     "0.9": {
+      "precision": 0.96,
+      "recall": 0.02,
+      "f1": 0.039,
+      "found": 25,
+      "correct": 24,
+      "truth": 1221
+     }
+    },
+    "photo": {
+     "with_objects": 327,
+     "flagged": 0.902,
+     "without_objects": 0,
+     "false_alarm": null
+    }
+   },
+   "plastopol": {
+    "images": 484,
+    "ap50": 0.735,
+    "ap50_95": 0.54,
+    "per_class": {
+     "litter": 0.735
+    },
+    "threshold": 0.52,
+    "overall": {
+     "precision": 0.823,
+     "recall": 0.608,
+     "f1": 0.7,
+     "found": 821,
+     "correct": 676,
+     "truth": 1111
+    },
+    "by_threshold": {
+     "0.1": {
+      "precision": 0.415,
+      "recall": 0.814,
+      "f1": 0.55,
+      "found": 2179,
+      "correct": 904,
+      "truth": 1111
+     },
+     "0.2": {
+      "precision": 0.572,
+      "recall": 0.752,
+      "f1": 0.649,
+      "found": 1461,
+      "correct": 835,
+      "truth": 1111
+     },
+     "0.3": {
+      "precision": 0.666,
+      "recall": 0.704,
+      "f1": 0.684,
+      "found": 1174,
+      "correct": 782,
+      "truth": 1111
+     },
+     "0.4": {
+      "precision": 0.745,
+      "recall": 0.666,
+      "f1": 0.703,
+      "found": 993,
+      "correct": 740,
+      "truth": 1111
+     },
+     "0.5": {
+      "precision": 0.814,
+      "recall": 0.622,
+      "f1": 0.705,
+      "found": 849,
+      "correct": 691,
+      "truth": 1111
+     },
+     "0.6": {
+      "precision": 0.86,
+      "recall": 0.565,
+      "f1": 0.682,
+      "found": 730,
+      "correct": 628,
+      "truth": 1111
+     },
+     "0.7": {
+      "precision": 0.929,
+      "recall": 0.492,
+      "f1": 0.644,
+      "found": 589,
+      "correct": 547,
+      "truth": 1111
+     },
+     "0.8": {
+      "precision": 0.956,
+      "recall": 0.367,
+      "f1": 0.531,
+      "found": 427,
+      "correct": 408,
+      "truth": 1111
+     },
+     "0.9": {
+      "precision": 1.0,
+      "recall": 0.077,
+      "f1": 0.144,
+      "found": 86,
+      "correct": 86,
+      "truth": 1111
+     }
+    },
+    "photo": {
+     "with_objects": 484,
+     "flagged": 0.895,
+     "without_objects": 0,
+     "false_alarm": null
+    }
+   }
+  },
+  "baseline": {
+   "taco": {
+    "images": 327,
+    "ap50": 0.062,
+    "ap50_95": 0.044,
+    "per_class": {
+     "litter": 0.062
+    },
+    "threshold": 0.05,
+    "overall": {
+     "precision": 0.576,
+     "recall": 0.043,
+     "f1": 0.081,
+     "found": 92,
+     "correct": 53,
+     "truth": 1221
+    },
+    "by_threshold": {
+     "0.1": {
+      "precision": 0.587,
+      "recall": 0.022,
+      "f1": 0.043,
+      "found": 46,
+      "correct": 27,
+      "truth": 1221
+     },
+     "0.2": {
+      "precision": 0.81,
+      "recall": 0.014,
+      "f1": 0.027,
+      "found": 21,
+      "correct": 17,
+      "truth": 1221
+     },
+     "0.3": {
+      "precision": 0.857,
+      "recall": 0.01,
+      "f1": 0.019,
+      "found": 14,
+      "correct": 12,
+      "truth": 1221
+     },
+     "0.4": {
+      "precision": 0.9,
+      "recall": 0.007,
+      "f1": 0.015,
+      "found": 10,
+      "correct": 9,
+      "truth": 1221
+     },
+     "0.5": {
+      "precision": 0.889,
+      "recall": 0.007,
+      "f1": 0.013,
+      "found": 9,
+      "correct": 8,
+      "truth": 1221
+     },
+     "0.6": {
+      "precision": 1.0,
+      "recall": 0.004,
+      "f1": 0.008,
+      "found": 5,
+      "correct": 5,
+      "truth": 1221
+     },
+     "0.7": {
+      "precision": 1.0,
+      "recall": 0.002,
+      "f1": 0.005,
+      "found": 3,
+      "correct": 3,
+      "truth": 1221
+     },
+     "0.8": {
+      "precision": 1.0,
+      "recall": 0.002,
+      "f1": 0.003,
+      "found": 2,
+      "correct": 2,
+      "truth": 1221
+     },
+     "0.9": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 0,
+      "correct": 0,
+      "truth": 1221
+     }
+    },
+    "photo": {
+     "with_objects": 327,
+     "flagged": 0.202,
+     "without_objects": 0,
+     "false_alarm": null
+    }
+   },
+   "plastopol": {
+    "images": 484,
+    "ap50": 0.167,
+    "ap50_95": 0.116,
+    "per_class": {
+     "litter": 0.167
+    },
+    "threshold": 0.05,
+    "overall": {
+     "precision": 0.638,
+     "recall": 0.131,
+     "f1": 0.218,
+     "found": 229,
+     "correct": 146,
+     "truth": 1111
+    },
+    "by_threshold": {
+     "0.1": {
+      "precision": 0.669,
+      "recall": 0.075,
+      "f1": 0.134,
+      "found": 124,
+      "correct": 83,
+      "truth": 1111
+     },
+     "0.2": {
+      "precision": 0.726,
+      "recall": 0.041,
+      "f1": 0.077,
+      "found": 62,
+      "correct": 45,
+      "truth": 1111
+     },
+     "0.3": {
+      "precision": 0.938,
+      "recall": 0.027,
+      "f1": 0.052,
+      "found": 32,
+      "correct": 30,
+      "truth": 1111
+     },
+     "0.4": {
+      "precision": 0.955,
+      "recall": 0.019,
+      "f1": 0.037,
+      "found": 22,
+      "correct": 21,
+      "truth": 1111
+     },
+     "0.5": {
+      "precision": 1.0,
+      "recall": 0.012,
+      "f1": 0.023,
+      "found": 13,
+      "correct": 13,
+      "truth": 1111
+     },
+     "0.6": {
+      "precision": 1.0,
+      "recall": 0.008,
+      "f1": 0.016,
+      "found": 9,
+      "correct": 9,
+      "truth": 1111
+     },
+     "0.7": {
+      "precision": 1.0,
+      "recall": 0.007,
+      "f1": 0.014,
+      "found": 8,
+      "correct": 8,
+      "truth": 1111
+     },
+     "0.8": {
+      "precision": 1.0,
+      "recall": 0.006,
+      "f1": 0.013,
+      "found": 7,
+      "correct": 7,
+      "truth": 1111
+     },
+     "0.9": {
+      "precision": 1.0,
+      "recall": 0.001,
+      "f1": 0.002,
+      "found": 1,
+      "correct": 1,
+      "truth": 1111
+     }
+    },
+    "photo": {
+     "with_objects": 484,
+     "flagged": 0.298,
+     "without_objects": 0,
+     "false_alarm": null
+    }
+   }
+  }
+ },
+ "road": {
+  "model": {
+   "test": {
+    "images": 837,
+    "ap50": 0.324,
+    "ap50_95": 0.114,
+    "per_class": {
+     "lengthwise": 0.237,
+     "crosswise": 0.174,
+     "crazed": 0.521,
+     "pothole": 0.363
+    },
+    "threshold": 0.24,
+    "overall": {
+     "precision": 0.426,
+     "recall": 0.339,
+     "f1": 0.377,
+     "found": 1012,
+     "correct": 431,
+     "truth": 1272
+    },
+    "by_threshold": {
+     "0.1": {
+      "precision": 0.235,
+      "recall": 0.498,
+      "f1": 0.319,
+      "found": 2703,
+      "correct": 634,
+      "truth": 1272
+     },
+     "0.2": {
+      "precision": 0.378,
+      "recall": 0.384,
+      "f1": 0.381,
+      "found": 1291,
+      "correct": 488,
+      "truth": 1272
+     },
+     "0.3": {
+      "precision": 0.523,
+      "recall": 0.285,
+      "f1": 0.369,
+      "found": 694,
+      "correct": 363,
+      "truth": 1272
+     },
+     "0.4": {
+      "precision": 0.651,
+      "recall": 0.19,
+      "f1": 0.294,
+      "found": 372,
+      "correct": 242,
+      "truth": 1272
+     },
+     "0.5": {
+      "precision": 0.747,
+      "recall": 0.116,
+      "f1": 0.201,
+      "found": 198,
+      "correct": 148,
+      "truth": 1272
+     },
+     "0.6": {
+      "precision": 0.882,
+      "recall": 0.059,
+      "f1": 0.111,
+      "found": 85,
+      "correct": 75,
+      "truth": 1272
+     },
+     "0.7": {
+      "precision": 1.0,
+      "recall": 0.014,
+      "f1": 0.028,
+      "found": 18,
+      "correct": 18,
+      "truth": 1272
+     },
+     "0.8": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 0,
+      "correct": 0,
+      "truth": 1272
+     },
+     "0.9": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 0,
+      "correct": 0,
+      "truth": 1272
+     }
+    },
+    "photo": {
+     "with_objects": 526,
+     "flagged": 0.823,
+     "without_objects": 311,
+     "false_alarm": 0.18
+    },
+    "classes": {
+     "lengthwise": {
+      "precision": 0.388,
+      "recall": 0.229,
+      "f1": 0.288,
+      "found": 304,
+      "correct": 118,
+      "truth": 516
+     },
+     "crosswise": {
+      "precision": 0.357,
+      "recall": 0.179,
+      "f1": 0.238,
+      "found": 115,
+      "correct": 41,
+      "truth": 229
+     },
+     "crazed": {
+      "precision": 0.527,
+      "recall": 0.547,
+      "f1": 0.537,
+      "found": 353,
+      "correct": 186,
+      "truth": 340
+     },
+     "pothole": {
+      "precision": 0.358,
+      "recall": 0.46,
+      "f1": 0.403,
+      "found": 240,
+      "correct": 86,
+      "truth": 187
+     }
+    }
+   },
+   "test_czech": {
+    "images": 436,
+    "ap50": 0.118,
+    "ap50_95": 0.037,
+    "per_class": {
+     "lengthwise": 0.188,
+     "crosswise": 0.112,
+     "crazed": 0.124,
+     "pothole": 0.048
+    },
+    "threshold": 0.24,
+    "overall": {
+     "precision": 0.213,
+     "recall": 0.101,
+     "f1": 0.137,
+     "found": 127,
+     "correct": 27,
+     "truth": 267
+    },
+    "by_threshold": {
+     "0.1": {
+      "precision": 0.102,
+      "recall": 0.221,
+      "f1": 0.14,
+      "found": 578,
+      "correct": 59,
+      "truth": 267
+     },
+     "0.2": {
+      "precision": 0.187,
+      "recall": 0.135,
+      "f1": 0.157,
+      "found": 193,
+      "correct": 36,
+      "truth": 267
+     },
+     "0.3": {
+      "precision": 0.31,
+      "recall": 0.067,
+      "f1": 0.111,
+      "found": 58,
+      "correct": 18,
+      "truth": 267
+     },
+     "0.4": {
+      "precision": 0.4,
+      "recall": 0.03,
+      "f1": 0.056,
+      "found": 20,
+      "correct": 8,
+      "truth": 267
+     },
+     "0.5": {
+      "precision": 0.25,
+      "recall": 0.004,
+      "f1": 0.007,
+      "found": 4,
+      "correct": 1,
+      "truth": 267
+     },
+     "0.6": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 0,
+      "correct": 0,
+      "truth": 267
+     },
+     "0.7": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 0,
+      "correct": 0,
+      "truth": 267
+     },
+     "0.8": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 0,
+      "correct": 0,
+      "truth": 267
+     },
+     "0.9": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 0,
+      "correct": 0,
+      "truth": 267
+     }
+    },
+    "photo": {
+     "with_objects": 166,
+     "flagged": 0.434,
+     "without_objects": 270,
+     "false_alarm": 0.137
+    },
+    "classes": {
+     "lengthwise": {
+      "precision": 0.64,
+      "recall": 0.101,
+      "f1": 0.174,
+      "found": 25,
+      "correct": 16,
+      "truth": 159
+     },
+     "crosswise": {
+      "precision": 0.2,
+      "recall": 0.039,
+      "f1": 0.066,
+      "found": 10,
+      "correct": 2,
+      "truth": 51
+     },
+     "crazed": {
+      "precision": 0.097,
+      "recall": 0.35,
+      "f1": 0.152,
+      "found": 72,
+      "correct": 7,
+      "truth": 20
+     },
+     "pothole": {
+      "precision": 0.1,
+      "recall": 0.054,
+      "f1": 0.07,
+      "found": 20,
+      "correct": 2,
+      "truth": 37
+     }
+    }
+   }
+  },
+  "baseline": {
+   "test": {
+    "images": 837,
+    "ap50": 0.0,
+    "ap50_95": 0.0,
+    "per_class": {
+     "lengthwise": 0.0,
+     "crosswise": 0.0,
+     "crazed": 0.001,
+     "pothole": 0.0
+    },
+    "threshold": 0.33,
+    "overall": {
+     "precision": 0.008,
+     "recall": 0.013,
+     "f1": 0.01,
+     "found": 1945,
+     "correct": 16,
+     "truth": 1272
+    },
+    "by_threshold": {
+     "0.1": {
+      "precision": 0.004,
+      "recall": 0.018,
+      "f1": 0.006,
+      "found": 6182,
+      "correct": 23,
+      "truth": 1272
+     },
+     "0.2": {
+      "precision": 0.006,
+      "recall": 0.016,
+      "f1": 0.008,
+      "found": 3621,
+      "correct": 20,
+      "truth": 1272
+     },
+     "0.3": {
+      "precision": 0.008,
+      "recall": 0.014,
+      "f1": 0.01,
+      "found": 2235,
+      "correct": 18,
+      "truth": 1272
+     },
+     "0.4": {
+      "precision": 0.009,
+      "recall": 0.009,
+      "f1": 0.009,
+      "found": 1369,
+      "correct": 12,
+      "truth": 1272
+     },
+     "0.5": {
+      "precision": 0.005,
+      "recall": 0.003,
+      "f1": 0.004,
+      "found": 818,
+      "correct": 4,
+      "truth": 1272
+     },
+     "0.6": {
+      "precision": 0.005,
+      "recall": 0.002,
+      "f1": 0.002,
+      "found": 444,
+      "correct": 2,
+      "truth": 1272
+     },
+     "0.7": {
+      "precision": 0.004,
+      "recall": 0.001,
+      "f1": 0.001,
+      "found": 238,
+      "correct": 1,
+      "truth": 1272
+     },
+     "0.8": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 117,
+      "correct": 0,
+      "truth": 1272
+     },
+     "0.9": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 66,
+      "correct": 0,
+      "truth": 1272
+     }
+    },
+    "photo": {
+     "with_objects": 526,
+     "flagged": 0.876,
+     "without_objects": 311,
+     "false_alarm": 0.72
+    },
+    "classes": {
+     "lengthwise": {
+      "precision": 0.031,
+      "recall": 0.006,
+      "f1": 0.01,
+      "found": 98,
+      "correct": 3,
+      "truth": 516
+     },
+     "crosswise": {
+      "precision": 0.003,
+      "recall": 0.004,
+      "f1": 0.003,
+      "found": 366,
+      "correct": 1,
+      "truth": 229
+     },
+     "crazed": {
+      "precision": 0.008,
+      "recall": 0.035,
+      "f1": 0.014,
+      "found": 1415,
+      "correct": 12,
+      "truth": 340
+     },
+     "pothole": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 66,
+      "correct": 0,
+      "truth": 187
+     }
+    }
+   },
+   "test_czech": {
+    "images": 436,
+    "ap50": 0.0,
+    "ap50_95": 0.0,
+    "per_class": {
+     "lengthwise": 0.0,
+     "crosswise": 0.0,
+     "crazed": 0.0,
+     "pothole": 0.0
+    },
+    "threshold": 0.33,
+    "overall": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "found": 1571,
+     "correct": 0,
+     "truth": 267
+    },
+    "by_threshold": {
+     "0.1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 3076,
+      "correct": 0,
+      "truth": 267
+     },
+     "0.2": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 2468,
+      "correct": 0,
+      "truth": 267
+     },
+     "0.3": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 1697,
+      "correct": 0,
+      "truth": 267
+     },
+     "0.4": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 1281,
+      "correct": 0,
+      "truth": 267
+     },
+     "0.5": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 981,
+      "correct": 0,
+      "truth": 267
+     },
+     "0.6": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 654,
+      "correct": 0,
+      "truth": 267
+     },
+     "0.7": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 326,
+      "correct": 0,
+      "truth": 267
+     },
+     "0.8": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 151,
+      "correct": 0,
+      "truth": 267
+     },
+     "0.9": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 73,
+      "correct": 0,
+      "truth": 267
+     }
+    },
+    "photo": {
+     "with_objects": 166,
+     "flagged": 1.0,
+     "without_objects": 270,
+     "false_alarm": 1.0
+    },
+    "classes": {
+     "lengthwise": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 82,
+      "correct": 0,
+      "truth": 159
+     },
+     "crosswise": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 388,
+      "correct": 0,
+      "truth": 51
+     },
+     "crazed": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 1007,
+      "correct": 0,
+      "truth": 20
+     },
+     "pothole": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "found": 94,
+      "correct": 0,
+      "truth": 37
+     }
+    }
+   }
+  }
+ },
+ "traffic": {
+  "avenue": {
+   "truth": 51,
+   "model": {
+    "found": 46,
+    "wrong": 0
+   },
+   "motion": {
+    "found": 48,
+    "wrong": 0
+   }
+  },
+  "street": {
+   "truth": 15,
+   "model": {
+    "found": 14,
+    "wrong": 1
+   },
+   "motion": {
+    "found": 10,
+    "wrong": 6
+   }
+  },
+  "badline": {
+   "truth": 15,
+   "model": {
+    "found": 4,
+    "wrong": 1
+   },
+   "motion": {
+    "found": 4,
+    "wrong": 3
+   }
+  }
+ }
+}

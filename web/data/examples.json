@@ -1,0 +1,67 @@
+{
+ "thresholds": {
+  "litter": 52,
+  "road": 24,
+  "traffic": 25
+ },
+ "litter": [
+  {
+   "id": "gutter-bag",
+   "file": "examples/gutter-bag.jpg",
+   "thumb": "examples/gutter-bag-thumb.jpg",
+   "credit": "PlastOPol, CC BY 4.0"
+  },
+  {
+   "id": "verge",
+   "file": "examples/verge.jpg",
+   "thumb": "examples/verge-thumb.jpg",
+   "credit": "PlastOPol, CC BY 4.0"
+  },
+  {
+   "id": "box",
+   "file": "examples/box.jpg",
+   "thumb": "examples/box-thumb.jpg",
+   "credit": "PlastOPol, CC BY 4.0"
+  },
+  {
+   "id": "cigarettes",
+   "file": "examples/cigarettes.jpg",
+   "thumb": "examples/cigarettes-thumb.jpg",
+   "credit": "PlastOPol, CC BY 4.0"
+  }
+ ],
+ "road": [
+  {
+   "id": "crossing",
+   "file": "examples/crossing.jpg",
+   "thumb": "examples/crossing-thumb.jpg",
+   "credit": "RDD2022, CC BY-SA 4.0"
+  },
+  {
+   "id": "patched-lane",
+   "file": "examples/patched-lane.jpg",
+   "thumb": "examples/patched-lane-thumb.jpg",
+   "credit": "RDD2022, CC BY-SA 4.0"
+  },
+  {
+   "id": "suburb",
+   "file": "examples/suburb.jpg",
+   "thumb": "examples/suburb-thumb.jpg",
+   "credit": "RDD2022, CC BY-SA 4.0"
+  },
+  {
+   "id": "cobbles",
+   "file": "examples/cobbles.jpg",
+   "thumb": "examples/cobbles-thumb.jpg",
+   "credit": "RDD2022, CC BY-SA 4.0"
+  }
+ ],
+ "traffic": [
+  {
+   "id": "avenue",
+   "file": "examples/avenue.mp4",
+   "thumb": "examples/avenue-thumb.jpg",
+   "credit": "Jeffrey Beach (Beachfront), CC BY 3.0"
+  }
+ ]
+}
